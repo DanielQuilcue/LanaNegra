@@ -1,7 +1,7 @@
 import type { Product } from '../types/product';
 
 // ────────────────────────────────────────────────────────────
-//  Catálogo LanaNegra
+//  Catálogo Historias Tejidas
 //  Cada producto vive en su propia carpeta dentro de
 //  `public/images/productos/<slug>/` y cada foto existe en dos
 //  tamaños: `-1200.webp` (ficha) y `-600.webp` (tarjetas).
@@ -204,7 +204,7 @@ export const products: Product[] = [
     category: 'Navidad',
     kicker: 'Espíritu navideño',
     description:
-      'El reno clásico de LanaNegra: suéter rojo con cuello blanco, astas marrones y lazo dorado para colgarlo. Tejido a mano para la temporada decembrina.',
+      'El reno clásico de Historias Tejidas: suéter rojo con cuello blanco, astas marrones y lazo dorado para colgarlo. Tejido a mano para la temporada decembrina.',
     whatsapp: WHATSAPP,
   },
   {
@@ -497,7 +497,7 @@ export const products: Product[] = [
     badge: 'new',
     badgeLabel: 'Diseño propio',
     category: 'Creaciones Propias',
-    kicker: 'Diseño original LanaNegra',
+    kicker: 'Diseño original Historias Tejidas',
     description:
       'Nuestro capibara tejido a mano, con su fiel patito de mochila. Una creación propia llena de ternura.',
     whatsapp: WHATSAPP,
@@ -511,9 +511,9 @@ export const products: Product[] = [
     badge: 'new',
     badgeLabel: 'Diseño propio',
     category: 'Creaciones Propias',
-    kicker: 'Diseño original LanaNegra',
+    kicker: 'Diseño original Historias Tejidas',
     description:
-      'Un sapo de cuello largo, patas cortas y sonrisa traviesa con lengua roja, tejido a mano como creación original de LanaNegra.',
+      'Un sapo de cuello largo, patas cortas y sonrisa traviesa con lengua roja, tejido a mano como creación original de Historias Tejidas.',
     whatsapp: WHATSAPP,
   },
 

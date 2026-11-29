@@ -19,7 +19,7 @@ function buildWAMsg(items: CartItem[], total: number): string {
   const lines = items
     .map(i => `• ${i.name} ×${i.quantity} — ${formatCOP(i.price * i.quantity)}`)
     .join('\n');
-  return `Hola LanaNegra! 🧸 Quiero hacer este pedido:\n\n${lines}\n\n*Total: ${formatCOP(total)}*\n\n¡Gracias! 💕`;
+  return `Hola Historias Tejidas! 🧸 Quiero hacer este pedido:\n\n${lines}\n\n*Total: ${formatCOP(total)}*\n\n¡Gracias! 💕`;
 }
 
 /* ── Sub-components ──────────────────────────────────────── */

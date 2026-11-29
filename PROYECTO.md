@@ -1,4 +1,4 @@
-# LanaNegra
+# Historias Tejidas
 
 Tienda/catálogo web ultra rápida con carga de imágenes optimizada, animaciones fluidas y excelente UX.
 
@@ -61,8 +61,8 @@ http://localhost:4321
 
 ## Notas
 
-- Cerebro del proyecto en Obsidian: `Documents/Obsidian/LanaNegra/`
+- Cerebro del proyecto en Obsidian: `Documents/Obsidian/Historias Tejidas/`
 - Imágenes de productos via Cloudinary (configurar cuenta y CLOUDINARY_URL en .env)
 - Islands de React solo donde hay interactividad: carrito, filtros, modales
-- Paleta de colores basada en `DESIGN.md` (Lananegra Artisanal)
+- Paleta de colores basada en `DESIGN.md` (Historias Tejidas Artisanal)
 - Fuente: Quicksand desde Google Fonts

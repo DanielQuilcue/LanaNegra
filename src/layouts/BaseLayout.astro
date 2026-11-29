@@ -11,7 +11,7 @@ interface Props {
 }
 
 const {
-  title = 'LanaNegra — Amigurumis artesanales',
+  title = 'Historias Tejidas — Amigurumis artesanales',
   description = 'Compañeros suaves para momentos inolvidables. Amigurumis tejidos a mano con amor.',
   image = '/images/Hero/Rata.2.jpg',
 } = Astro.props;
@@ -32,7 +32,7 @@ const ogImageURL = new URL(image, Astro.site ?? Astro.url.origin).href;
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="LanaNegra" />
+    <meta property="og:site_name" content="Historias Tejidas" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:image" content={ogImageURL} />
@@ -73,7 +73,7 @@ const ogImageURL = new URL(image, Astro.site ?? Astro.url.origin).href;
 
     <!-- Botones flotantes: WhatsApp (siempre) + Ir arriba (al hacer scroll) -->
     <a
-      href="https://wa.me/573228369024?text=Hola%20LanaNegra!%20%F0%9F%A7%B8%20Quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20amigurumis"
+      href="https://wa.me/573228369024?text=Hola%20Historias Tejidas!%20%F0%9F%A7%B8%20Quiero%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20amigurumis"
       target="_blank"
       rel="noopener noreferrer"
       class="float-btn float-whatsapp"

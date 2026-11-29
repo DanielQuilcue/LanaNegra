@@ -19,7 +19,7 @@ export function getStaticPaths() {
 const { product, related } = Astro.props;
 
 const price = `$${product.price.toLocaleString('es-CO')} ${product.currency ?? 'COP'}`;
-const whatsappMsg = encodeURIComponent(`Hola LanaNegra! Me interesa el ${product.name} 🧸`);
+const whatsappMsg = encodeURIComponent(`Hola Historias Tejidas! Me interesa el ${product.name} 🧸`);
 const whatsappUrl = `https://wa.me/${product.whatsapp ?? '573228369024'}?text=${whatsappMsg}`;
 const productPath = `/tienda/${slugify(product.name)}`;
 
@@ -39,10 +39,10 @@ const productSchema = {
   '@type': 'Product',
   name: product.name,
   image: galleryImages.map(img => new URL(img, siteOrigin).href),
-  description: product.description ?? `${product.name} — amigurumi tejido a mano por LanaNegra.`,
+  description: product.description ?? `${product.name} — amigurumi tejido a mano por Historias Tejidas.`,
   sku: product.id,
   category: product.category,
-  brand: { '@type': 'Brand', name: 'LanaNegra' },
+  brand: { '@type': 'Brand', name: 'Historias Tejidas' },
   offers: {
     '@type': 'Offer',
     url: new URL(productPath, siteOrigin).href,
@@ -53,7 +53,7 @@ const productSchema = {
 };
 ---
 
-<BaseLayout title={`${product.name} — LanaNegra`} description={product.description} image={product.image}>
+<BaseLayout title={`${product.name} — Historias Tejidas`} description={product.description} image={product.image}>
 
   <script type="application/ld+json" set:html={JSON.stringify(productSchema)} />
 

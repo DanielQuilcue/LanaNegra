@@ -6,7 +6,7 @@ import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
 
 // TODO: reemplazar por el dominio real antes de publicar en producción.
-const SITE_URL = 'https://lananegra.com';
+const SITE_URL = 'https://historiastejidas.com';
 
 // https://astro.build/config
 export default defineConfig({
