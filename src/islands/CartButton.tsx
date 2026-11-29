@@ -15,7 +15,7 @@ export default function CartButton() {
         width: '40px',
         height: '40px',
         borderRadius: '9999px',
-        background: '#f1eee5',
+        background: '#f4f4f5',
         border: 'none',
         cursor: 'pointer',
         display: 'flex',
@@ -23,11 +23,11 @@ export default function CartButton() {
         justifyContent: 'center',
         flexShrink: 0,
       }}
-      onMouseEnter={e => (e.currentTarget.style.background = '#f3ddd0')}
-      onMouseLeave={e => (e.currentTarget.style.background = '#f1eee5')}
+      onMouseEnter={e => (e.currentTarget.style.background = '#fecaca')}
+      onMouseLeave={e => (e.currentTarget.style.background = '#f4f4f5')}
     >
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
-        stroke="#7d4a2e" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
+        stroke="#dc2626" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
         aria-hidden="true">
         <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
         <line x1="3" y1="6" x2="21" y2="6"/>
@@ -46,7 +46,7 @@ export default function CartButton() {
               position: 'absolute',
               top: '-3px',
               right: '-3px',
-              background: '#7d4a2e',
+              background: '#dc2626',
               color: '#ffffff',
               fontSize: '0.6rem',
               fontWeight: 700,
@@ -59,7 +59,7 @@ export default function CartButton() {
               fontFamily: "'Quicksand', sans-serif",
               lineHeight: 1,
               pointerEvents: 'none',
-              border: '1.5px solid #fdf9f0',
+              border: '1.5px solid #ffffff',
             }}
           >
             {count > 99 ? '99+' : count}

@@ -32,7 +32,7 @@ function StepBtn({ label, onClick }: { label: string; onClick: () => void }) {
       style={{
         width: '26px', height: '26px',
         borderRadius: '9999px',
-        background: '#f1eee5',
+        background: '#f4f4f5',
         border: 'none',
         cursor: 'pointer',
         fontWeight: 700,
@@ -41,13 +41,13 @@ function StepBtn({ label, onClick }: { label: string; onClick: () => void }) {
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
-        color: '#7d4a2e',
+        color: '#dc2626',
         fontFamily: "'Quicksand', sans-serif",
         flexShrink: 0,
         transition: 'background 0.15s, transform 0.1s',
       }}
-      onMouseEnter={e => (e.currentTarget.style.background = '#f3ddd0')}
-      onMouseLeave={e => (e.currentTarget.style.background = '#f1eee5')}
+      onMouseEnter={e => (e.currentTarget.style.background = '#fecaca')}
+      onMouseLeave={e => (e.currentTarget.style.background = '#f4f4f5')}
       onMouseDown={e => (e.currentTarget.style.transform = 'scale(0.9)')}
       onMouseUp={e => (e.currentTarget.style.transform = 'scale(1)')}
     >
@@ -81,7 +81,7 @@ function CartItemRow({ item, index }: { item: CartItem; index: number }) {
         width: '60px', height: '60px',
         borderRadius: '0.75rem',
         overflow: 'hidden',
-        background: 'linear-gradient(135deg, #f3ddd0 0%, #dde4cf 100%)',
+        background: 'linear-gradient(135deg, #fecaca 0%, #374151 100%)',
         flexShrink: 0,
       }}>
         <img
@@ -97,7 +97,7 @@ function CartItemRow({ item, index }: { item: CartItem; index: number }) {
         <p style={{
           fontWeight: 700,
           fontSize: '0.875rem',
-          color: '#1c1c17',
+          color: '#111827',
           whiteSpace: 'nowrap',
           overflow: 'hidden',
           textOverflow: 'ellipsis',
@@ -105,14 +105,14 @@ function CartItemRow({ item, index }: { item: CartItem; index: number }) {
         }}>
           {item.name}
         </p>
-        <p style={{ fontSize: '0.8125rem', color: '#7d4a2e', fontWeight: 700, margin: '2px 0 0' }}>
+        <p style={{ fontSize: '0.8125rem', color: '#dc2626', fontWeight: 700, margin: '2px 0 0' }}>
           {formatCOP(item.price * item.quantity)}
         </p>
 
         {/* Quantity stepper */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.375rem', marginTop: '0.4rem' }}>
           <StepBtn label="−" onClick={() => updateQuantity(item.id, item.quantity - 1)} />
-          <span style={{ fontWeight: 700, fontSize: '0.875rem', minWidth: '1.25rem', textAlign: 'center', color: '#1c1c17' }}>
+          <span style={{ fontWeight: 700, fontSize: '0.875rem', minWidth: '1.25rem', textAlign: 'center', color: '#111827' }}>
             {item.quantity}
           </span>
           <StepBtn label="+" onClick={() => updateQuantity(item.id, item.quantity + 1)} />
@@ -133,7 +133,7 @@ function CartItemRow({ item, index }: { item: CartItem; index: number }) {
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
-          color: '#d4c2c5',
+          color: '#d1d5db',
           flexShrink: 0,
           transition: 'color 0.15s, background 0.15s',
         }}
@@ -142,7 +142,7 @@ function CartItemRow({ item, index }: { item: CartItem; index: number }) {
           e.currentTarget.style.background = '#ffdad6';
         }}
         onMouseLeave={e => {
-          e.currentTarget.style.color = '#d4c2c5';
+          e.currentTarget.style.color = '#d1d5db';
           e.currentTarget.style.background = 'transparent';
         }}
       >
@@ -173,10 +173,10 @@ function EmptyState() {
       }}
     >
       <span style={{ fontSize: '2.75rem', lineHeight: 1 }}>🧺</span>
-      <p style={{ fontWeight: 700, fontSize: '1rem', color: '#1c1c17', margin: '0.25rem 0 0' }}>
+      <p style={{ fontWeight: 700, fontSize: '1rem', color: '#111827', margin: '0.25rem 0 0' }}>
         Tu carrito está vacío
       </p>
-      <p style={{ fontSize: '0.8125rem', color: '#827376', maxWidth: '200px', lineHeight: 1.6, margin: 0 }}>
+      <p style={{ fontSize: '0.8125rem', color: '#6b7280', maxWidth: '200px', lineHeight: 1.6, margin: 0 }}>
         Agrega amigurumis desde la tienda para comenzar tu pedido.
       </p>
     </motion.div>
@@ -246,7 +246,7 @@ export default function CartPanel() {
             style={{
               position: 'fixed', top: 0, right: 0, bottom: 0,
               width: '400px', maxWidth: '100vw',
-              background: '#fdf9f0',
+              background: '#ffffff',
               zIndex: 201,
               display: 'flex', flexDirection: 'column',
               boxShadow: '-6px 0 48px rgba(130,79,102,0.13)',
@@ -261,10 +261,10 @@ export default function CartPanel() {
               flexShrink: 0,
             }}>
               <div>
-                <h2 style={{ fontSize: '1.125rem', fontWeight: 700, color: '#1c1c17', letterSpacing: '-0.01em', margin: 0 }}>
+                <h2 style={{ fontSize: '1.125rem', fontWeight: 700, color: '#111827', letterSpacing: '-0.01em', margin: 0 }}>
                   Mi Carrito
                 </h2>
-                <p style={{ fontSize: '0.75rem', color: '#827376', margin: '2px 0 0' }}>
+                <p style={{ fontSize: '0.75rem', color: '#6b7280', margin: '2px 0 0' }}>
                   {totalItems === 0
                     ? 'Vacío'
                     : `${totalItems} producto${totalItems !== 1 ? 's' : ''}`}
@@ -278,20 +278,20 @@ export default function CartPanel() {
                 style={{
                   width: '36px', height: '36px',
                   borderRadius: '9999px',
-                  background: '#f1eee5',
+                  background: '#f4f4f5',
                   border: 'none',
                   cursor: 'pointer',
                   display: 'flex', alignItems: 'center', justifyContent: 'center',
                   transition: 'background 0.15s, transform 0.1s',
                   flexShrink: 0,
                 }}
-                onMouseEnter={e => (e.currentTarget.style.background = '#f3ddd0')}
-                onMouseLeave={e => (e.currentTarget.style.background = '#f1eee5')}
+                onMouseEnter={e => (e.currentTarget.style.background = '#fecaca')}
+                onMouseLeave={e => (e.currentTarget.style.background = '#f4f4f5')}
                 onMouseDown={e => (e.currentTarget.style.transform = 'scale(0.93)')}
                 onMouseUp={e => (e.currentTarget.style.transform = 'scale(1)')}
               >
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
-                  stroke="#7d4a2e" strokeWidth="2.5" strokeLinecap="round">
+                  stroke="#dc2626" strokeWidth="2.5" strokeLinecap="round">
                   <line x1="18" y1="6" x2="6" y2="18"/>
                   <line x1="6" y1="6" x2="18" y2="18"/>
                 </svg>
@@ -322,12 +322,12 @@ export default function CartPanel() {
                     padding: '1.25rem 1.5rem',
                     borderTop: '1px solid rgba(212,194,199,0.35)',
                     flexShrink: 0,
-                    background: '#fdf9f0',
+                    background: '#ffffff',
                   }}
                 >
                   {/* Total */}
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.875rem' }}>
-                    <span style={{ fontSize: '0.875rem', fontWeight: 600, color: '#504446' }}>
+                    <span style={{ fontSize: '0.875rem', fontWeight: 600, color: '#4b5563' }}>
                       Total del pedido
                     </span>
                     <motion.span
@@ -335,7 +335,7 @@ export default function CartPanel() {
                       initial={{ scale: 0.88, opacity: 0 }}
                       animate={{ scale: 1, opacity: 1 }}
                       transition={{ type: 'spring', duration: 0.35, bounce: 0.25 }}
-                      style={{ fontSize: '1.25rem', fontWeight: 700, color: '#7d4a2e', letterSpacing: '-0.015em' }}
+                      style={{ fontSize: '1.25rem', fontWeight: 700, color: '#dc2626', letterSpacing: '-0.015em' }}
                     >
                       {formatCOP(total)}
                     </motion.span>
@@ -350,7 +350,7 @@ export default function CartPanel() {
                       gap: '0.55rem',
                       width: '100%',
                       padding: '0.9rem 1.5rem',
-                      background: '#55644f',
+                      background: '#111827',
                       color: '#ffffff',
                       border: 'none',
                       borderRadius: '9999px',
@@ -362,12 +362,12 @@ export default function CartPanel() {
                       transition: 'background 0.15s, transform 0.12s, box-shadow 0.12s',
                     }}
                     onMouseEnter={e => {
-                      e.currentTarget.style.background = '#55644f';
+                      e.currentTarget.style.background = '#111827';
                       e.currentTarget.style.transform = 'translateY(-1px)';
                       e.currentTarget.style.boxShadow = '0 4px 0 0 rgba(28,48,42,0.4)';
                     }}
                     onMouseLeave={e => {
-                      e.currentTarget.style.background = '#55644f';
+                      e.currentTarget.style.background = '#111827';
                       e.currentTarget.style.transform = 'translateY(0)';
                       e.currentTarget.style.boxShadow = '0 2px 0 0 rgba(28,48,42,0.5)';
                     }}
@@ -386,7 +386,7 @@ export default function CartPanel() {
                     Comprar por WhatsApp
                   </button>
 
-                  <p style={{ fontSize: '0.7rem', color: '#827376', textAlign: 'center', marginTop: '0.75rem', lineHeight: 1.5 }}>
+                  <p style={{ fontSize: '0.7rem', color: '#6b7280', textAlign: 'center', marginTop: '0.75rem', lineHeight: 1.5 }}>
                     Te enviaremos el resumen del pedido por WhatsApp
                   </p>
                 </motion.div>

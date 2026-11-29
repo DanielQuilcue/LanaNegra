@@ -55,15 +55,15 @@ const PER_PAGE = 8;
     <div class="max-w-[1400px] mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
       <!-- Texto -->
       <div>
-        <span class="hero-item chip chip-active mb-6 inline-flex" style="background:#dde4cf; color:#55644f; border:none;">
+        <span class="hero-item chip chip-active mb-6 inline-flex" style="background:#374151; color:#111827; border:none;">
           <span class="material-symbols-outlined filled" style="font-size:16px;">stars</span>
           Tejidos a mano
         </span>
-        <h1 class="hero-item mb-6" style="font-family:'Plus Jakarta Sans', sans-serif; font-weight:800; font-size:clamp(2rem,5vw,3rem); line-height:1.15; color:#1c1c17; letter-spacing:-0.02em;">
+        <h1 class="hero-item mb-6" style="font-family:'Plus Jakarta Sans', sans-serif; font-weight:800; font-size:clamp(2rem,5vw,3rem); line-height:1.15; color:#111827; letter-spacing:-0.02em;">
           Compañeros suaves para momentos
-          <span style="color:#96604a; font-style:italic;"> inolvidables</span>
+          <span style="color:#b91c1c; font-style:italic;"> inolvidables</span>
         </h1>
-        <p class="hero-item mb-8 leading-relaxed" style="font-size:1.1rem; color:#504446; max-width:440px;">
+        <p class="hero-item mb-8 leading-relaxed" style="font-size:1.1rem; color:#4b5563; max-width:440px;">
           Cada amigurumi nace de horas de dedicación, hilo suave y mucho amor artesanal. El compañero perfecto para cada historia.
         </p>
         <div class="hero-item flex flex-wrap gap-4">
@@ -124,7 +124,7 @@ const PER_PAGE = 8;
       ))}
     </div>
 
-    <p id="catalogo-empty" class="text-center mt-10 hidden" style="color:#827376;">
+    <p id="catalogo-empty" class="text-center mt-10 hidden" style="color:#6b7280;">
       No hay productos en esta categoría todavía.
     </p>
 
@@ -134,16 +134,16 @@ const PER_PAGE = 8;
       class="hidden flex-wrap items-center justify-center gap-2 mt-12"
       aria-label="Paginación del catálogo"
     ></nav>
-    <p id="catalogo-contador" class="text-center mt-4" style="color:#827376; font-size:0.85rem;"></p>
+    <p id="catalogo-contador" class="text-center mt-4" style="color:#6b7280; font-size:0.85rem;"></p>
   </section>
 
   <!-- ══════════════════════════ PASOS ══════════════════════════ -->
-  <section class="py-20" style="background:#f1eee5;">
+  <section class="py-20" style="background:#f4f4f5;">
     <div class="max-w-[1400px] mx-auto px-6">
       <div class="text-center mb-14">
         <h2 class="section-title mb-3">Tejido paso a paso</h2>
         <div class="divider-dots"><span></span><span></span><span></span></div>
-        <p class="mt-3 text-base" style="color:#504446;">Así es como tu amigurumi llega a tus manos</p>
+        <p class="mt-3 text-base" style="color:#4b5563;">Así es como tu amigurumi llega a tus manos</p>
       </div>
 
       <div id="pasos-track" class="relative grid grid-cols-2 md:grid-cols-4 gap-8 px-4">
@@ -153,8 +153,8 @@ const PER_PAGE = 8;
             <div class={`step-icon motion-float ${step.iconVariant}`}>
               <span class="material-symbols-outlined" style="font-size:2rem;">{step.icon}</span>
             </div>
-            <h3 style="font-family:'Plus Jakarta Sans', sans-serif; font-weight:700; font-size:1rem; color:#1c1c17;">{step.label}</h3>
-            <p class="text-sm leading-relaxed" style="color:#504446; max-width:160px;">{step.description}</p>
+            <h3 style="font-family:'Plus Jakarta Sans', sans-serif; font-weight:700; font-size:1rem; color:#111827;">{step.label}</h3>
+            <p class="text-sm leading-relaxed" style="color:#4b5563; max-width:160px;">{step.description}</p>
           </div>
         ))}
       </div>
@@ -166,7 +166,7 @@ const PER_PAGE = 8;
     <div class="text-center mb-12">
       <h2 class="section-title mb-3">Historias Suaves</h2>
       <div class="divider-dots"><span></span><span></span><span></span></div>
-      <p class="mt-3 text-base" style="color:#504446;">Lo que dicen quienes ya tienen su compañero</p>
+      <p class="mt-3 text-base" style="color:#4b5563;">Lo que dicen quienes ya tienen su compañero</p>
     </div>
 
     <div id="testimonios-track" class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -174,13 +174,13 @@ const PER_PAGE = 8;
         <article class="review-card motion-item">
           <div class="flex gap-1 mb-3">
             {Array.from({ length: review.rating }).map(() => (
-              <span class="material-symbols-outlined filled motion-star" style="color:#7d4a2e; font-size:1.1rem;">star</span>
+              <span class="material-symbols-outlined filled motion-star" style="color:#dc2626; font-size:1.1rem;">star</span>
             ))}
           </div>
-          <p class="text-sm leading-relaxed mb-4" style="color:#504446; font-style:italic;">"{review.text}"</p>
+          <p class="text-sm leading-relaxed mb-4" style="color:#4b5563; font-style:italic;">"{review.text}"</p>
           <div class="flex items-center justify-between">
-            <span style="font-family:'Plus Jakarta Sans', sans-serif; font-weight:700; font-size:0.875rem; color:#1c1c17;">{review.author}</span>
-            <span class="text-xs" style="color:#827376;">{review.date}</span>
+            <span style="font-family:'Plus Jakarta Sans', sans-serif; font-weight:700; font-size:0.875rem; color:#111827;">{review.author}</span>
+            <span class="text-xs" style="color:#6b7280;">{review.date}</span>
           </div>
         </article>
       ))}
@@ -189,12 +189,12 @@ const PER_PAGE = 8;
 
   <!-- ══════════════════════════ CTA FINAL ══════════════════════════ -->
   <section class="px-6 py-20">
-    <div id="cta-card" class="max-w-4xl mx-auto rounded-[3rem] overflow-hidden relative text-center p-12 md:p-16" style="background:linear-gradient(135deg, #96604a 0%, #5d3f52 100%);">
+    <div id="cta-card" class="max-w-4xl mx-auto rounded-[3rem] overflow-hidden relative text-center p-12 md:p-16" style="background:linear-gradient(135deg, #b91c1c 0%, #374151 100%);">
       <div class="motion-drift absolute top-0 right-0 w-64 h-64 rounded-full pointer-events-none" style="background:rgba(255,255,255,0.1); filter:blur(48px); margin-right:-8rem; margin-top:-8rem;"></div>
       <div class="motion-drift absolute bottom-0 left-0 w-80 h-80 rounded-full pointer-events-none" style="background:rgba(0,0,0,0.1); filter:blur(48px); margin-left:-10rem; margin-bottom:-10rem; animation-delay:-4s;"></div>
 
       <div class="relative z-10">
-        <p class="text-sm font-600 mb-3 tracking-widest uppercase" style="color:#f3ddd0; font-weight:600;">¿Algo especial en mente?</p>
+        <p class="text-sm font-600 mb-3 tracking-widest uppercase" style="color:#fecaca; font-weight:600;">¿Algo especial en mente?</p>
         <h2 class="mb-4" style="font-family:'Plus Jakarta Sans', sans-serif; font-weight:800; font-size:2rem; color:#ffffff; line-height:1.2;">
           Crea tu amigurumi personalizado
         </h2>
@@ -205,7 +205,7 @@ const PER_PAGE = 8;
           id="personaliza"
           href="mailto:hola@historiastejidas.com"
           class="cta-btn inline-flex items-center gap-2 font-700 rounded-full px-8 py-4"
-          style="background:#fae9df; color:#7d4a2e; font-weight:700; box-shadow:0 8px 30px rgba(0,0,0,0.2);"
+          style="background:#fee2e2; color:#dc2626; font-weight:700; box-shadow:0 8px 30px rgba(0,0,0,0.2);"
         >
           Escribirnos
           <span class="material-symbols-outlined" style="font-size:20px;">send</span>
@@ -441,7 +441,7 @@ const PER_PAGE = 8;
     border-radius: 9999px;
     border: 1px solid rgba(212, 194, 197, 0.65);
     background: #ffffff;
-    color: #504446;
+    color: #4b5563;
     font-family: 'Plus Jakarta Sans', sans-serif;
     font-weight: 700;
     font-size: 0.9rem;
@@ -451,13 +451,13 @@ const PER_PAGE = 8;
                 color 160ms ease, transform 160ms ease;
   }
   .pag-btn:hover:not(:disabled):not([aria-current='page']) {
-    border-color: #7d4a2e;
-    color: #7d4a2e;
+    border-color: #dc2626;
+    color: #dc2626;
     transform: translateY(-1px);
   }
   .pag-btn[aria-current='page'] {
-    background: #7d4a2e;
-    border-color: #7d4a2e;
+    background: #dc2626;
+    border-color: #dc2626;
     color: #ffffff;
     cursor: default;
   }
@@ -466,7 +466,7 @@ const PER_PAGE = 8;
     cursor: not-allowed;
   }
   .pag-btn:focus-visible {
-    outline: 2px solid #7d4a2e;
+    outline: 2px solid #dc2626;
     outline-offset: 2px;
   }
 

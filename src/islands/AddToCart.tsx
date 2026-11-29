@@ -47,7 +47,7 @@ export default function AddToCart({ id, name, price, currency, image }: Props) {
         gap: '0.55rem',
         width: '100%',
         padding: '0.9rem 1.75rem',
-        backgroundColor: added ? '#55644f' : '#5d3f52',
+        backgroundColor: added ? '#111827' : '#374151',
         color: '#ffffff',
         border: 'none',
         borderRadius: '9999px',
