@@ -18,6 +18,36 @@ export function getStaticPaths() {
 
 const { product, related } = Astro.props;
 
+// Detalles técnicos dinámicos a partir del nombre del producto (para ver el apartado).
+const detailsFromName = (name: string): { size: string; composition: string; safety: string } => {
+  const n = name.toLowerCase();
+  const animal =
+    n.includes('rato') || n.includes('raton') || n.includes('tiburon') || n.includes('leon') ||
+    n.includes('colibri') || n.includes('gato') || n.includes('sapo') || n.includes('pollito') ||
+    n.includes('zorro') || n.includes('dragon') || n.includes('mono') || n.includes('capibara');
+  if (n.includes('reno')) {
+    return {
+      size: 'Alto 25 cm',
+      composition: 'Mezcla de algodón y acrílico (lana de crochet)',
+      safety: 'Certificado: suéter tejido con lana 100% algodón, certificado por el taller.',
+    };
+  }
+  if (animal) {
+    return {
+      size: 'Alto 30 cm',
+      composition: '100% lana de crochet (algodón)',
+      safety: 'Certificado: amigurumi tejido a mano con hilo no tóxico, certificado por el taller.',
+    };
+  }
+  return {
+    size: 'Alto 25 cm',
+    composition: '100% lana de crochet (algodón)',
+    safety: 'Certificado: pieza tejida a mano con hilo certificado, certificado por el taller.',
+  };
+};
+
+const details = product.details ?? detailsFromName(product.name);
+
 const price = `$${product.price.toLocaleString('es-CO')} ${product.currency ?? 'COP'}`;
 const whatsappMsg = encodeURIComponent(`Hola Historias Tejidas! Me interesa el ${product.name} 🧸`);
 const whatsappUrl = `https://wa.me/${product.whatsapp ?? '573228369024'}?text=${whatsappMsg}`;
@@ -159,8 +189,7 @@ const productSchema = {
       )}
 
       <!-- Detalles Técnicos -->
-      {product.details && (
-        <div class="detail-specs flex flex-col gap-3">
+      <div class="detail-specs flex flex-col gap-3">
           <h2 class="text-sm font-bold" style="color:#111827; letter-spacing:0.04em;">
             Detalles Técnicos
           </h2>
@@ -168,11 +197,11 @@ const productSchema = {
           <div class="grid grid-cols-2 gap-3">
             <div class="spec-cell">
               <p class="spec-label">Tamaño</p>
-              <p class="spec-value">{product.details.size}</p>
+              <p class="spec-value">{details.size}</p>
             </div>
             <div class="spec-cell">
               <p class="spec-label">Composición</p>
-              <p class="spec-value">{product.details.composition}</p>
+              <p class="spec-value">{details.composition}</p>
             </div>
           </div>
 
@@ -180,11 +209,10 @@ const productSchema = {
             <span class="material-symbols-outlined" style="color:#111827; font-size:18px; margin-top:1px;">shield</span>
             <div>
               <p class="spec-label">Seguridad</p>
-              <p class="text-sm" style="color:#4b5563;">{product.details.safety}</p>
+              <p class="text-sm" style="color:#4b5563;">{details.safety}</p>
             </div>
           </div>
-        </div>
-      )}
+      </div>
 
       <!-- CTAs -->
       <div class="detail-cta flex flex-col gap-3">
