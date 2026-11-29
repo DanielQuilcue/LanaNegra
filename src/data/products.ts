@@ -396,7 +396,7 @@ export const products: Product[] = [
     category: 'Navidad',
     kicker: 'Espíritu navideño',
     description:
-      'Un gnomo navideño con gorro rojo y barba blanca tejida, listo para decorar tu hogar en las fiestas.',
+      'Un duende navideño con gorro rojo y barba blanca tejida, listo para decorar tu hogar en las fiestas.',
     whatsapp: WHATSAPP,
   },
   {
@@ -410,7 +410,7 @@ export const products: Product[] = [
     category: 'Navidad',
     kicker: 'Espíritu navideño',
     description:
-      'Gnomo navideño con trenzas y detalles dorados, tejido con mucho cariño para celebrar la temporada.',
+      'Duende navideño con trenzas y detalles dorados, tejido con mucho cariño para celebrar la temporada.',
     whatsapp: WHATSAPP,
   },
   {
