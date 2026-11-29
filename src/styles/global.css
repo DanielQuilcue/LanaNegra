@@ -75,10 +75,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .glass-nav {
-  background: rgba(253, 249, 240, 0.85);
+  background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  border-bottom: 1px solid rgba(212, 194, 197, 0.4);
+  border-bottom: 1px solid rgba(209, 213, 219, 0.4);
 }
 
 /* ── Blob ambientales (fondos que se mueven solos) ─────── */
@@ -159,8 +159,8 @@ h1, h2, h3, h4, h5, h6 {
 .chip:hover { transform: scale(1.05); }
 .chip:active { transform: scale(0.95); }
 .chip-active   { background-color: #dc2626; color: #ffffff; box-shadow: 0 4px 14px rgba(112,70,83,0.2); }
-.chip-inactive { background-color: #f9fafb; color: #4b5563; border-color: rgba(212,194,197,0.5); }
-.chip-inactive:hover { background-color: rgba(139,94,107,0.12); border-color: transparent; }
+.chip-inactive { background-color: #111827; color: #ffffff; border-color: transparent; }
+.chip-inactive:hover { background-color: #1f2937; border-color: transparent; }
 
 .product-card {
   background: #ffffff;
