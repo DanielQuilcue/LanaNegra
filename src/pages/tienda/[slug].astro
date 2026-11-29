@@ -64,7 +64,7 @@ const productSchema = {
       <li aria-hidden="true">•</li>
       <li><a href="/#catalogo" class="transition-colors hover-primary">Colección</a></li>
       <li aria-hidden="true">•</li>
-      <li style="color:#704653; font-weight:700;">{product.name}</li>
+      <li style="color:#7d4a2e; font-weight:700;">{product.name}</li>
     </ol>
   </nav>
 
@@ -78,7 +78,7 @@ const productSchema = {
       <div class="relative w-full">
         <div
           class="product-blob relative flex items-center justify-center overflow-hidden"
-          style="background: linear-gradient(135deg, #ffd9e2 0%, #f7f3ea 48%, #c9e9de 100%); padding: clamp(1rem, 4vw, 2.5rem); aspect-ratio: 1/1;"
+          style="background: linear-gradient(135deg, #f3ddd0 0%, #f7f3ea 48%, #e6ecd9 100%); padding: clamp(1rem, 4vw, 2.5rem); aspect-ratio: 1/1;"
         >
           {product.badge && (
             <span class={`badge ${badgeClass[product.badge!]} absolute top-5 left-5 z-10`}>
@@ -135,7 +135,7 @@ const productSchema = {
     <div class="flex flex-col gap-5 min-w-0">
 
       <!-- Kicker -->
-      <p class="detail-kicker text-xs font-bold uppercase tracking-widest" style="color:#47645b; letter-spacing:0.12em;">
+      <p class="detail-kicker text-xs font-bold uppercase tracking-widest" style="color:#55644f; letter-spacing:0.12em;">
         {product.kicker ?? product.category}
       </p>
 
@@ -145,14 +145,14 @@ const productSchema = {
       </h1>
 
       <!-- Precio -->
-      <p class="detail-price" style="font-family:'Plus Jakarta Sans', sans-serif; font-weight:700; font-size:1.5rem; color:#8b5e6b; letter-spacing:-0.01em;">
+      <p class="detail-price" style="font-family:'Plus Jakarta Sans', sans-serif; font-weight:700; font-size:1.5rem; color:#96604a; letter-spacing:-0.01em;">
         {price}
       </p>
 
       <!-- Descripción glassmorphism -->
       {product.description && (
         <blockquote class="detail-desc" style="background:rgba(199,231,219,0.35); backdrop-filter:blur(4px); border:1px solid rgba(199,231,219,0.5); border-radius:1rem; padding:1.25rem 1.5rem; margin:0;">
-          <p class="text-sm leading-relaxed" style="color:#3a5750; font-style:italic;">
+          <p class="text-sm leading-relaxed" style="color:#414c38; font-style:italic;">
             "{product.description}"
           </p>
         </blockquote>
@@ -177,7 +177,7 @@ const productSchema = {
           </div>
 
           <div class="flex items-start gap-3" style="padding: 0.5rem 0;">
-            <span class="material-symbols-outlined" style="color:#47645b; font-size:18px; margin-top:1px;">shield</span>
+            <span class="material-symbols-outlined" style="color:#55644f; font-size:18px; margin-top:1px;">shield</span>
             <div>
               <p class="spec-label">Seguridad</p>
               <p class="text-sm" style="color:#504446;">{product.details.safety}</p>
@@ -211,15 +211,15 @@ const productSchema = {
       <!-- Trust badges -->
       <div class="detail-badges flex items-center gap-6 pt-4" style="border-top: 1px solid rgba(212,194,197,0.35);">
         <div class="trust-badge">
-          <span class="material-symbols-outlined" style="color:#704653;">package_2</span>
+          <span class="material-symbols-outlined" style="color:#7d4a2e;">package_2</span>
           <span>Envío Nacional</span>
         </div>
         <div class="trust-badge">
-          <span class="material-symbols-outlined" style="color:#704653;">draw</span>
+          <span class="material-symbols-outlined" style="color:#7d4a2e;">draw</span>
           <span>Hecho a Mano</span>
         </div>
         <div class="trust-badge">
-          <span class="material-symbols-outlined" style="color:#704653;">eco</span>
+          <span class="material-symbols-outlined" style="color:#7d4a2e;">eco</span>
           <span>Eco-friendly</span>
         </div>
       </div>
@@ -335,10 +335,10 @@ const productSchema = {
     box-shadow: 0 4px 14px rgba(112,70,83,0.2);
   }
   .thumb-btn:focus-visible {
-    outline: 2px solid #704653;
+    outline: 2px solid #7d4a2e;
   }
   .thumb-btn.thumb-active {
-    border-color: #704653;
+    border-color: #7d4a2e;
     box-shadow: 0 0 0 3px rgba(112,70,83,0.14);
   }
 
@@ -368,7 +368,7 @@ const productSchema = {
     align-items: center;
     justify-content: center;
     gap: 0.55rem;
-    background: #47645b;
+    background: #55644f;
     color: #ffffff;
     padding: 0.9rem 1.75rem;
     border-radius: 9999px;
@@ -386,7 +386,7 @@ const productSchema = {
     transform: translateY(-1px);
   }
   .btn-whatsapp:active { transform: scale(0.98); }
-  .btn-whatsapp:focus-visible { outline: 2px solid #47645b; outline-offset: 3px; }
+  .btn-whatsapp:focus-visible { outline: 2px solid #55644f; outline-offset: 3px; }
 
 
   /* ── Trust badges ────────────────────────────────────── */
@@ -400,7 +400,7 @@ const productSchema = {
   .trust-badge span:last-child  { font-size: 0.7rem; font-weight: 600; color: #504446; }
 
   /* ── Hover breadcrumb ────────────────────────────────── */
-  .hover-primary:hover { color: #704653; }
+  .hover-primary:hover { color: #7d4a2e; }
 
   /* ── Scroll reveal for related ───────────────────────── */
   .reveal-item {

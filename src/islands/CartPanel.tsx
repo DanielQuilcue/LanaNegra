@@ -41,12 +41,12 @@ function StepBtn({ label, onClick }: { label: string; onClick: () => void }) {
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
-        color: '#704653',
+        color: '#7d4a2e',
         fontFamily: "'Quicksand', sans-serif",
         flexShrink: 0,
         transition: 'background 0.15s, transform 0.1s',
       }}
-      onMouseEnter={e => (e.currentTarget.style.background = '#ffd9e2')}
+      onMouseEnter={e => (e.currentTarget.style.background = '#f3ddd0')}
       onMouseLeave={e => (e.currentTarget.style.background = '#f1eee5')}
       onMouseDown={e => (e.currentTarget.style.transform = 'scale(0.9)')}
       onMouseUp={e => (e.currentTarget.style.transform = 'scale(1)')}
@@ -81,7 +81,7 @@ function CartItemRow({ item, index }: { item: CartItem; index: number }) {
         width: '60px', height: '60px',
         borderRadius: '0.75rem',
         overflow: 'hidden',
-        background: 'linear-gradient(135deg, #ffd9e2 0%, #c7e7db 100%)',
+        background: 'linear-gradient(135deg, #f3ddd0 0%, #dde4cf 100%)',
         flexShrink: 0,
       }}>
         <img
@@ -105,7 +105,7 @@ function CartItemRow({ item, index }: { item: CartItem; index: number }) {
         }}>
           {item.name}
         </p>
-        <p style={{ fontSize: '0.8125rem', color: '#704653', fontWeight: 700, margin: '2px 0 0' }}>
+        <p style={{ fontSize: '0.8125rem', color: '#7d4a2e', fontWeight: 700, margin: '2px 0 0' }}>
           {formatCOP(item.price * item.quantity)}
         </p>
 
@@ -285,13 +285,13 @@ export default function CartPanel() {
                   transition: 'background 0.15s, transform 0.1s',
                   flexShrink: 0,
                 }}
-                onMouseEnter={e => (e.currentTarget.style.background = '#ffd9e2')}
+                onMouseEnter={e => (e.currentTarget.style.background = '#f3ddd0')}
                 onMouseLeave={e => (e.currentTarget.style.background = '#f1eee5')}
                 onMouseDown={e => (e.currentTarget.style.transform = 'scale(0.93)')}
                 onMouseUp={e => (e.currentTarget.style.transform = 'scale(1)')}
               >
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
-                  stroke="#704653" strokeWidth="2.5" strokeLinecap="round">
+                  stroke="#7d4a2e" strokeWidth="2.5" strokeLinecap="round">
                   <line x1="18" y1="6" x2="6" y2="18"/>
                   <line x1="6" y1="6" x2="18" y2="18"/>
                 </svg>
@@ -335,7 +335,7 @@ export default function CartPanel() {
                       initial={{ scale: 0.88, opacity: 0 }}
                       animate={{ scale: 1, opacity: 1 }}
                       transition={{ type: 'spring', duration: 0.35, bounce: 0.25 }}
-                      style={{ fontSize: '1.25rem', fontWeight: 700, color: '#704653', letterSpacing: '-0.015em' }}
+                      style={{ fontSize: '1.25rem', fontWeight: 700, color: '#7d4a2e', letterSpacing: '-0.015em' }}
                     >
                       {formatCOP(total)}
                     </motion.span>
@@ -350,7 +350,7 @@ export default function CartPanel() {
                       gap: '0.55rem',
                       width: '100%',
                       padding: '0.9rem 1.5rem',
-                      background: '#47645b',
+                      background: '#55644f',
                       color: '#ffffff',
                       border: 'none',
                       borderRadius: '9999px',
@@ -362,12 +362,12 @@ export default function CartPanel() {
                       transition: 'background 0.15s, transform 0.12s, box-shadow 0.12s',
                     }}
                     onMouseEnter={e => {
-                      e.currentTarget.style.background = '#395249';
+                      e.currentTarget.style.background = '#55644f';
                       e.currentTarget.style.transform = 'translateY(-1px)';
                       e.currentTarget.style.boxShadow = '0 4px 0 0 rgba(28,48,42,0.4)';
                     }}
                     onMouseLeave={e => {
-                      e.currentTarget.style.background = '#47645b';
+                      e.currentTarget.style.background = '#55644f';
                       e.currentTarget.style.transform = 'translateY(0)';
                       e.currentTarget.style.boxShadow = '0 2px 0 0 rgba(28,48,42,0.5)';
                     }}
