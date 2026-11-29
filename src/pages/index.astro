@@ -299,8 +299,10 @@ const PER_PAGE = 8;
 
       filterButtons.forEach(b => {
         const active = b === btn;
-        b.classList.toggle('chip-active', active);
-        b.classList.toggle('chip-inactive', !active);
+        // Navidad se resalta en rojo; el resto en negro con letra blanca.
+        const isNavidad = b.dataset.category === 'Navidad';
+        b.classList.toggle('chip-active', active && isNavidad);
+        b.classList.toggle('chip-inactive', !(active && isNavidad));
       });
 
       render();
