@@ -163,7 +163,7 @@ h1, h2, h3, h4, h5, h6 {
 .chip-inactive:hover { background-color: #1f2937; border-color: transparent; }
 
 .product-card {
-  background: #ffffff;
+  background: #e8e8e8;
   border-radius: 1.5rem;
   overflow: hidden;
   box-shadow: 0 4px 24px 0 rgba(112, 70, 83, 0.08);
