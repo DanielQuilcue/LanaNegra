@@ -24,7 +24,7 @@ export const products: Product[] = [
   {
     id: '1',
     name: 'Ratón Arlequín',
-    price: 75000,
+    price: 20000,
     currency: 'COP',
     image: foto('rata-arlequin', '01', 'con'),
     thumbnails: [
@@ -46,7 +46,7 @@ export const products: Product[] = [
   {
     id: '2',
     name: 'Ratón Gris',
-    price: 75000,
+    price: 20000,
     currency: 'COP',
     image: foto('raton-gris', '01', 'con'),
     thumbnails: [
@@ -66,7 +66,7 @@ export const products: Product[] = [
   {
     id: '3',
     name: 'Sapo',
-    price: 75000,
+    price: 30000,
     currency: 'COP',
     image: foto('sapo', '01', 'con'),
     thumbnails: [
@@ -86,7 +86,7 @@ export const products: Product[] = [
   {
     id: '4',
     name: 'Pollito',
-    price: 75000,
+    price: 15000,
     currency: 'COP',
     image: foto('pollito', '01', 'con'),
     thumbnails: [
@@ -106,7 +106,7 @@ export const products: Product[] = [
   {
     id: '5',
     name: 'Tiburón',
-    price: 75000,
+    price: 35000,
     currency: 'COP',
     image: foto('tiburon', '01', 'con'),
     thumbnails: [
@@ -124,7 +124,7 @@ export const products: Product[] = [
   {
     id: '6',
     name: 'Zorro',
-    price: 75000,
+    price: 40000,
     currency: 'COP',
     image: foto('zorro', '01', 'con'),
     thumbnails: [
@@ -144,7 +144,7 @@ export const products: Product[] = [
   {
     id: '7',
     name: 'Dragón',
-    price: 75000,
+    price: 60000,
     currency: 'COP',
     image: foto('dragon', '01', 'con'),
     thumbnails: [
@@ -166,7 +166,7 @@ export const products: Product[] = [
   {
     id: '8',
     name: 'Mono',
-    price: 75000,
+    price: 100000,
     currency: 'COP',
     image: foto('mono', '01', 'con'),
     thumbnails: [
@@ -188,7 +188,7 @@ export const products: Product[] = [
   {
     id: '9',
     name: 'Reno Navideño',
-    price: 75000,
+    price: 25000,
     currency: 'COP',
     image: foto('reno-clasico', '01', 'con'),
     thumbnails: [
@@ -210,7 +210,7 @@ export const products: Product[] = [
   {
     id: '10',
     name: 'Reno de Suéter Verde',
-    price: 75000,
+    price: 25000,
     currency: 'COP',
     image: foto('reno-verde', '01', 'con'),
     thumbnails: [
@@ -232,7 +232,7 @@ export const products: Product[] = [
   {
     id: '11',
     name: 'Reno con Bufanda',
-    price: 75000,
+    price: 25000,
     currency: 'COP',
     image: foto('reno-bufanda', '01', 'con'),
     thumbnails: [
@@ -256,7 +256,7 @@ export const products: Product[] = [
   {
     id: '12',
     name: 'Gato Negro',
-    price: 75000,
+    price: 20000,
     currency: 'COP',
     image: foto('gato-negro', '01', 'con'),
     thumbnails: [
@@ -276,7 +276,7 @@ export const products: Product[] = [
   {
     id: '13',
     name: 'Gato Café',
-    price: 75000,
+    price: 20000,
     currency: 'COP',
     image: foto('gato-cafe', '01', 'con'),
     thumbnails: [
@@ -298,7 +298,7 @@ export const products: Product[] = [
   {
     id: '14',
     name: 'Dona de Chocolate',
-    price: 75000,
+    price: 15000,
     currency: 'COP',
     image: foto('dona', '01', 'con'),
     thumbnails: [
@@ -316,7 +316,7 @@ export const products: Product[] = [
   {
     id: '15',
     name: 'Vaso con Rana',
-    price: 75000,
+    price: 25000,
     currency: 'COP',
     image: foto('vaso-rana', '01', 'con'),
     thumbnails: [
@@ -334,7 +334,7 @@ export const products: Product[] = [
   {
     id: '16',
     name: 'Cerveza Tejida',
-    price: 75000,
+    price: 25000,
     currency: 'COP',
     image: foto('cerveza', '01', 'con'),
     thumbnails: [
@@ -361,7 +361,7 @@ export const products: Product[] = [
   {
     id: '17',
     name: 'León',
-    price: 75000,
+    price: 30000,
     currency: 'COP',
     image: fotoSimple('leon', '01'),
     thumbnails: [fotoSimple('leon', '01'), fotoSimple('leon', '02')],
@@ -374,7 +374,7 @@ export const products: Product[] = [
   {
     id: '18',
     name: 'Colibrí',
-    price: 75000,
+    price: 25000,
     currency: 'COP',
     image: fotoSimple('colibri', '01'),
     category: 'Animales',
@@ -432,7 +432,7 @@ export const products: Product[] = [
   {
     id: '22',
     name: 'Jake',
-    price: 75000,
+    price: 35000,
     currency: 'COP',
     image: fotoSimple('jake', '01'),
     category: 'Caricatura',
@@ -444,7 +444,7 @@ export const products: Product[] = [
   {
     id: '23',
     name: 'Bluey',
-    price: 75000,
+    price: 35000,
     currency: 'COP',
     image: fotoSimple('bluey', '01'),
     category: 'Caricatura',
@@ -458,7 +458,7 @@ export const products: Product[] = [
   {
     id: '24',
     name: 'Gato Luffy',
-    price: 75000,
+    price: 25000,
     currency: 'COP',
     image: fotoSimple('gato-luffy', '01'),
     category: 'Anime',
@@ -472,7 +472,7 @@ export const products: Product[] = [
   {
     id: '25',
     name: 'Batman',
-    price: 75000,
+    price: 45000,
     currency: 'COP',
     image: fotoSimple('batman', '01'),
     category: 'Superhéroes',
@@ -486,7 +486,7 @@ export const products: Product[] = [
   {
     id: '26',
     name: 'Capibara con Patito',
-    price: 75000,
+    price: 55000,
     currency: 'COP',
     image: fotoSimple('capibara', '01'),
     thumbnails: [
@@ -505,7 +505,7 @@ export const products: Product[] = [
   {
     id: '27',
     name: 'Sapo Cuello Largo',
-    price: 75000,
+    price: 30000,
     currency: 'COP',
     image: fotoSimple('sapo-cuello-largo', '01'),
     badge: 'new',
@@ -539,6 +539,55 @@ export const products: Product[] = [
     kicker: 'Detalles para el hogar',
     description:
       'Carpetas (doilies) tejidas a crochet en distintos tamaños, perfectas para decorar mesas y muebles con un toque artesanal.',
+    whatsapp: WHATSAPP,
+  },
+  // ── Creaciones Propias (nuevos) ────────────────────────────────────────
+  {
+    id: '30',
+    name: 'NIños',
+    price: 240000,
+    currency: 'COP',
+    image: fotoSimple('ninos', '01'),
+    thumbnails: [fotoSimple('ninos', '01')],
+    badge: 'new',
+    badgeLabel: 'Diseño propio',
+    category: 'Creaciones Propias',
+    kicker: 'Diseño original Historias Tejidas',
+    description:
+      'Colección de figuras tejidas a mano para los más pequeños: suaves, tamaño perfecto y con mucho cariño. Creaciones originales de Historias Tejidas.',
+    whatsapp: WHATSAPP,
+  },
+  {
+    id: '31',
+    name: 'Pulpo',
+    price: 75000,
+    currency: 'COP',
+    image: fotoSimple('pulpo', '01'),
+    thumbnails: [fotoSimple('pulpo', '01')],
+    badge: 'new',
+    badgeLabel: 'Diseño propio',
+    category: 'Creaciones Propias',
+    kicker: 'Diseño original Historias Tejidas',
+    description:
+      'Un pulpo tejido a mano con sus ocho brazos flexibles y su carita sonriente. Una creación original llena de ternura para el hogar.',
+    whatsapp: WHATSAPP,
+  },
+  {
+    id: '32',
+    name: 'Reno',
+    price: 75000,
+    currency: 'COP',
+    image: foto('reno-clasico', '01', 'con'),
+    thumbnails: [
+      foto('reno-clasico', '01', 'con'),
+      foto('reno-clasico', '02', 'con'),
+    ],
+    badge: 'new',
+    badgeLabel: 'Diseño propio',
+    category: 'Creaciones Propias',
+    kicker: 'Diseño original Historias Tejidas',
+    description:
+      'Un reno tejido a mano con su suéter clásico, listo para colgar en el árbol o abrazar en la repisa. Creación original de Historias Tejidas.',
     whatsapp: WHATSAPP,
   },
 ];
