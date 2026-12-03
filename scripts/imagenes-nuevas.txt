@@ -2,3 +2,9 @@ pareja-de-sapos|01|-|pareja de sapos/pareja sapos.png
 pulpos|01|-|pulpos/pulpo.rojo.png
 pulpos|02|-|pulpos/pulpo.gris.png
 daniel-el-burrito|01|-|burrito/hermano burro.png
+papa-noel|01|-|papa noel/papa noel.1.png
+papa-noel|02|-|papa noel/papa noel.2.png
+papa-noel|03|-|papa noel/papa noel.3.png
+papa-noel|01|-|papa noel/papa noel.1.png
+papa-noel|02|-|papa noel/papa noel.2.png
+papa-noel|03|-|papa noel/papa noel.3.png

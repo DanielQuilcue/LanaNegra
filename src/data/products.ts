@@ -594,7 +594,7 @@ export const products: Product[] = [
   {
     id: '33',
     name: 'Pareja de Sapos',
-    price: 75000,
+    price: 10000,
     currency: 'COP',
     image: fotoSimple('pareja-de-sapos', '01'),
     thumbnails: [fotoSimple('pareja-de-sapos', '01')],
@@ -609,7 +609,7 @@ export const products: Product[] = [
   {
     id: '34',
     name: 'Pulpos',
-    price: 75000,
+    price: 10000,
     currency: 'COP',
     image: fotoSimple('pulpos', '01'),
     thumbnails: [fotoSimple('pulpos', '01'), fotoSimple('pulpos', '02')],
@@ -624,7 +624,7 @@ export const products: Product[] = [
   {
     id: '35',
     name: 'Daniel el Burrito',
-    price: 75000,
+    price: 80000,
     currency: 'COP',
     image: fotoSimple('daniel-el-burrito', '01'),
     thumbnails: [fotoSimple('daniel-el-burrito', '01')],
