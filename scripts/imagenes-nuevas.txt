@@ -1,0 +1,4 @@
+pareja-de-sapos|01|-|pareja de sapos/pareja sapos.png
+pulpos|01|-|pulpos/pulpo.rojo.png
+pulpos|02|-|pulpos/pulpo.gris.png
+daniel-el-burrito|01|-|burrito/hermano burro.png

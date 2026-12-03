@@ -46,6 +46,13 @@ const categories = [
 
 // Productos por página del catálogo. Con 28 productos son 4 páginas.
 const PER_PAGE = 8;
+
+// Navidad primero (temporada navideña)
+const orderedProducts = [...products].sort((a, b) => {
+  const aNavidad = a.category === 'Navidad' ? 1 : 0;
+  const bNavidad = b.category === 'Navidad' ? 1 : 0;
+  return bNavidad - aNavidad;
+});
 ---
 
 <BaseLayout>
@@ -113,7 +120,7 @@ const PER_PAGE = 8;
 
     <!-- Grid de productos -->
     <div id="catalogo-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
-      {products.map((product, i) => (
+      {orderedProducts.map((product, i) => (
         <div
           class={`catalog-item stagger-item${i >= PER_PAGE ? ' pag-hidden' : ''}`}
           style={`--i: ${i}`}
