@@ -388,7 +388,7 @@ export const products: Product[] = [
   {
     id: '19',
     name: 'Señor Papá Noel',
-    price: 75000,
+    price: 220000,
     currency: 'COP',
     image: fotoSimple('papa-noel', '01'),
     thumbnails: [
@@ -407,7 +407,7 @@ export const products: Product[] = [
   {
     id: '20',
     name: 'Señora Papá Noel',
-    price: 320000,
+    price: 120000,
     currency: 'COP',
     image: fotoSimple('mama-noel', '01'),
     badge: 'new',
@@ -415,13 +415,13 @@ export const products: Product[] = [
     category: 'Navidad',
     kicker: 'Espíritu navideño',
     description:
-      'Duende navideño con trenzas y detalles dorados, tejido con mucho cariño para celebrar la temporada.',
+      'Señora noel, navideño con trenzas y detalles dorados, tejido con mucho cariño para celebrar la temporada.',
     whatsapp: WHATSAPP,
   },
   {
     id: '21',
     name: 'Grinch',
-    price: 75000,
+    price: 150000,
     currency: 'COP',
     image: fotoSimple('grinch', '01'),
     badge: 'new',
