@@ -21,3 +21,11 @@ rodolso-el-reno|04|-|rodolso el reno/reno.chiquito.2.png
 galleta|01|-|galleta/galleta.1.png
 galleta|02|-|galleta/galleta.2.png
 galleta|03|-|galleta/galleta.3.png
+muneco-de-nieve|01|-|muñeco de nieve/nieve.png
+muneco-de-nieve|02|-|muñeco de nieve/nieve.2.png
+muneco-de-nieve|03|-|muñeco de nieve/nieve.3.png
+daniel-el-burrito|02|-|burrito/hermanos burros.png
+muneco-de-nieve|01|-|muñeco de nieve/nive.png
+muneco-de-nieve|02|-|muñeco de nieve/nieve.2.png
+muneco-de-nieve|03|-|muñeco de nieve/nieve.3.png
+daniel-el-burrito|02|-|burrito/hermanos burros.png

@@ -645,7 +645,7 @@ export const products: Product[] = [
   {
     id: '36',
     name: 'Galleta',
-    price: 75000,
+    price: 150000,
     currency: 'COP',
     image: fotoSimple('galleta', '01'),
     thumbnails: [
@@ -662,7 +662,7 @@ export const products: Product[] = [
     whatsapp: WHATSAPP,
   },
   {
-    id: '37',
+    id: '130000',
     name: 'Muñeco de Nieve',
     price: 75000,
     currency: 'COP',
@@ -683,7 +683,7 @@ export const products: Product[] = [
   {
     id: '38',
     name: 'Rodolfo el Reno',
-    price: 75000,
+    price: 300000,
     currency: 'COP',
     image: fotoSimple('rodolso-el-reno', '01'),
     thumbnails: [
