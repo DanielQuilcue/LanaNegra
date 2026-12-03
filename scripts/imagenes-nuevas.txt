@@ -8,3 +8,16 @@ papa-noel|03|-|papa noel/papa noel.3.png
 papa-noel|01|-|papa noel/papa noel.1.png
 papa-noel|02|-|papa noel/papa noel.2.png
 papa-noel|03|-|papa noel/papa noel.3.png
+grich|01|-|grich/grich.1.png
+grich|02|-|grich/grich.2.png
+grich|03|-|grich/grich.3.png
+muneco-de-nieve|01|-|muñeco de nieve/nieve.1.png
+muneco-de-nieve|02|-|muñeco de nieve/nieve.2.png
+muneco-de-nieve|03|-|muñeco de nieve/nieve.3.png
+rodolso-el-reno|01|-|rodolso el reno/reno.1.png
+rodolso-el-reno|02|-|rodolso el reno/reno.2.png
+rodolso-el-reno|03|-|rodolso el reno/reno.chiquito.1.png
+rodolso-el-reno|04|-|rodolso el reno/reno.chiquito.2.png
+galleta|01|-|galleta/galleta.1.png
+galleta|02|-|galleta/galleta.2.png
+galleta|03|-|galleta/galleta.3.png
