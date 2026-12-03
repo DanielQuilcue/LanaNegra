@@ -407,7 +407,7 @@ export const products: Product[] = [
   {
     id: '20',
     name: 'Señora Papá Noel',
-    price: 75000,
+    price: 320000,
     currency: 'COP',
     image: fotoSimple('mama-noel', '01'),
     badge: 'new',
@@ -672,9 +672,9 @@ export const products: Product[] = [
     whatsapp: WHATSAPP,
   },
   {
-    id: '130000',
+    id: '37',
     name: 'Muñeco de Nieve',
-    price: 75000,
+    price: 130000,
     currency: 'COP',
     image: fotoSimple('muneco-de-nieve', '02'),
     thumbnails: [
