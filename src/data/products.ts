@@ -11,7 +11,7 @@ import type { Product } from '../types/product';
 // ────────────────────────────────────────────────────────────
 
 const IMG = '/images/productos';
-const WHATSAPP = '573228369024';
+const WHATSAPP = '573107503071';
 
 const foto = (slug: string, n: string, tipo: 'con' | 'sin') =>
   `${IMG}/${slug}/${n}-${tipo}-1200.webp`;

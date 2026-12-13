@@ -7,7 +7,7 @@ import {
   type CartItem,
 } from '../stores/cart';
 
-const WA_NUMBER = '573228369024';
+const WA_NUMBER = '573107503071';
 
 /* ── Helpers ─────────────────────────────────────────────── */
 

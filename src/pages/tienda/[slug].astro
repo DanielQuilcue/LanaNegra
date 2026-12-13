@@ -50,7 +50,7 @@ const details = product.details ?? detailsFromName(product.name);
 
 const price = `$${product.price.toLocaleString('es-CO')} ${product.currency ?? 'COP'}`;
 const whatsappMsg = encodeURIComponent(`Hola Historias Tejidas! Me interesa el ${product.name} 🧸`);
-const whatsappUrl = `https://wa.me/${product.whatsapp ?? '573228369024'}?text=${whatsappMsg}`;
+const whatsappUrl = `https://wa.me/${product.whatsapp ?? '573107503071'}?text=${whatsappMsg}`;
 const productPath = `/tienda/${slugify(product.name)}`;
 
 const badgeClass: Record<string, string> = {
